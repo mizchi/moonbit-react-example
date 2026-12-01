@@ -1,5 +1,7 @@
 name = "mizchi/react_sample_app"
 
+version = "0.0.1"
+
 import {
   "mizchi/js@0.13.1",
   "mizchi/js_browser@0.13.1",
