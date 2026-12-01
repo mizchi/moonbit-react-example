@@ -22,18 +22,16 @@ jobs:
           node-version: 24
           cache: "pnpm"
       - name: Install dependencies
-        run: pnpm install
-      - name: Setup Moon
-        uses: illusory0x0/setup-moonbit@v0.1.0
-        with: 
-          version: stable
+        run: pnpm install --frozen-lockfile
+      - name: Install MoonBit
+        run: |
+          curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash
+          echo "$HOME/.moon/bin" >> "$GITHUB_PATH"
       - name: moon version
         run: |
           moon version --all
       - name: install module dependencies
-        run: |
-          moon update
-          moon install
+        run: moon update
       - name: moon check
         run: moon check --deny-warn
       - name: moon info
@@ -44,6 +42,4 @@ jobs:
         run: |
           moon test --target js
       - name: build
-        run: |
-          moon build --target js
-          pnpm build
+        run: pnpm build

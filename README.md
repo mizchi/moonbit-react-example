@@ -21,11 +21,11 @@ Install moonbit https://www.moonbitlang.com/download/
 $ pnpm install
 
 # develop
-$ moon build # or moon build --target js --watch
+$ moon build --target js --release # add --watch for continuous builds
 $ pnpm vite
 
 # build
-$ pnpm vite build
+$ pnpm build
 ```
 
 ## LICENSE

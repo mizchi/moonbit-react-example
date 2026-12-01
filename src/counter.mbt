@@ -6,8 +6,10 @@ enum CounterAction {
 ///|
 pub fn counter(_ : Unit) -> @react.Element {
   let (count, dispatch) = useReducer(
-    (state : Int, action : CounterAction) => match action {
-      CounterAction::Increment => state + 1
+    (state : Int32, action : CounterAction) => {
+      match action {
+        CounterAction::Increment => state + 1
+      }
     },
     0,
   )
