@@ -1,0 +1,22 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "mizchi/react_sample_app"
+
+import {
+  "mizchi/npm_typed/react",
+}
+
+// Values
+pub fn counter(Unit) -> @react.Element
+
+// Errors
+
+// Types and methods
+type CounterAction
+
+type ItemViewProps
+
+type MyContextProps
+
+// Type aliases
+
+// Traits

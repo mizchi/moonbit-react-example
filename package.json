@@ -2,7 +2,7 @@
   "private": true,
   "scripts": {
     "dev": "vite dev",
-    "build": "vite build",
+    "build": "moon build --target js --release && vite build",
     "test": "moon test"
   },
   "license": "MIT",
